@@ -1,0 +1,79 @@
+# 💊 MedAssist
+
+Smart Medication Tracker & Reminder System
+
+## 📌 Overview
+
+MedAssist is a full-stack web application designed to help
+users manage prescriptions, track medication schedules,
+monitor remaining supplies, and receive automated reminders.
+
+## 🎯 Objectives
+
+- Automated medication reminders
+- Prescription management
+- Remaining supply tracking
+- Real-time dashboard
+- User authentication
+
+## 🛠️ Technology Stack
+
+Frontend:
+- React.js
+- Tailwind CSS
+- JavaScript
+
+Backend:
+- Node.js
+- Express.js
+
+Database:
+- MongoDB
+- Mongoose
+
+Tools:
+- Git
+- GitHub
+
+## 🏗️ System Architecture
+
+React Client
+      ↓
+Express REST API
+      ↓
+MongoDB
+
+## ✨ Key Features
+
+- Real-time medication alarms
+- Prescription inventory tracking
+- Dynamic remaining-day calculation
+- Interactive dashboard
+- User authentication
+- Medication record management
+
+## 🧪 Testing
+
+- 18 Unit Tests
+- 12 Integration Tests
+- 10 UAT Scenarios
+- 94% Code Coverage
+
+## 📊 Evaluation
+
+- 12 Users
+- 7 Days
+- 98% Task Completion Rate
+- 86.5/100 SUS Score
+
+## 🚀 Future Improvements
+
+- WhatsApp/SMS notifications
+- Cross-device push notifications
+- Enhanced notification services
+
+## 👩‍💻 Developer
+
+Samadhi Madubhashini  
+BICT (Hons)  
+University of Vavuniya
